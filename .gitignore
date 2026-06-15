@@ -1,0 +1,51 @@
+# Python
+
+**pycache**/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Ambientes virtuais
+
+.venv/
+venv/
+env/
+
+# Editores e sistema operacional
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dados locais
+
+data/raw/
+data/processed/
+
+# Modelos e checkpoints
+
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+weights/
+
+# Resultados gerados
+
+results/multiseed_ablation/
+results/predictions/
+runs/
+logs/
+wandb/
+*.log
+
+# Notebooks
+
+.ipynb_checkpoints/
+
+# Configurações locais
+
+.env
+*.tmp
+*.bak
