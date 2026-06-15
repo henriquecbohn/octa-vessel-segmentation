@@ -1,0 +1,5 @@
+model,dice_mean,dice_std_subjects,iou_mean,iou_std_subjects,precision,recall
+R1: U-Net sem augmentação,0.869,0.034,0.770,0.049,0.883,0.857
+R2: U-Net com augmentação,0.887,0.034,0.799,0.050,0.891,0.886
+R3: U-Net + ResNet34,0.871,0.035,0.774,0.051,0.867,0.878
+R4: U-Net + EfficientNet-B0,0.878,0.036,0.784,0.052,0.869,0.889

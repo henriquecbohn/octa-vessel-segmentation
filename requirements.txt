@@ -1,0 +1,11 @@
+torch==2.7.1
+torchvision
+segmentation-models-pytorch
+albumentations
+numpy
+pandas
+scikit-learn
+Pillow
+matplotlib
+tqdm
+opencv-python-headless

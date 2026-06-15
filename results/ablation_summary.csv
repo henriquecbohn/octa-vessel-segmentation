@@ -1,0 +1,6 @@
+policy,dice_mean,dice_std_seeds,iou_mean,iou_std_seeds,delta_dice_vs_none
+none,0.885,0.005,0.795,0.008,0.0000
+geometric,0.892,0.005,0.806,0.006,0.0068
+intensity,0.887,0.007,0.798,0.010,0.0016
+geometric_intensity,0.892,0.005,0.806,0.006,0.0067
+full,0.892,0.006,0.806,0.008,0.0070
